@@ -1,0 +1,6 @@
+
+Opening Firefox browser
+fake_username--> robert12
+fake_email--> jeffrey50@example.com
+
+Browser Closed

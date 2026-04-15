@@ -1,0 +1,14 @@
+2026-04-13 18:41:27,727 - INFO - test_Credkart_login_001 - 19 - This is info log
+2026-04-13 18:41:27,754 - WARNING - test_Credkart_login_001 - 20 - This is warning log
+2026-04-13 18:41:27,754 - ERROR - test_Credkart_login_001 - 21 - This is error log
+2026-04-13 18:41:27,755 - CRITICAL - test_Credkart_login_001 - 22 - This is critical log
+2026-04-13 18:44:47,079 - INFO - test_Credkart_login_001 - 19 - This is info log
+2026-04-13 18:44:47,088 - WARNING - test_Credkart_login_001 - 20 - This is warning log
+2026-04-13 18:44:47,089 - ERROR - test_Credkart_login_001 - 21 - This is error log
+2026-04-13 18:44:47,092 - CRITICAL - test_Credkart_login_001 - 22 - This is critical log
+2026-04-15 17:28:48,503 - WARNING - _process_logs - 151 - Error sending stats to Plausible: error sending request for url (https://plausible.io/api/event)
+2026-04-15 17:28:48,515 - WARNING - _process_logs - 151 - Error sending stats to Plausible: error sending request for url (https://plausible.io/api/event)
+2026-04-15 17:29:48,303 - INFO - test_Credkart_login_001 - 19 - This is info log
+2026-04-15 17:29:48,330 - WARNING - test_Credkart_login_001 - 20 - This is warning log
+2026-04-15 17:29:48,332 - ERROR - test_Credkart_login_001 - 21 - This is error log
+2026-04-15 17:29:48,332 - CRITICAL - test_Credkart_login_001 - 22 - This is critical log

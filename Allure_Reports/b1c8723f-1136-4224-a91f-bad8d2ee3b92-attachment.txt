@@ -1,0 +1,5 @@
+[33mWARNING [0m selenium.webdriver.common.selenium_manager:selenium_manager.py:151 Error sending stats to Plausible: error sending request for url (https://plausible.io/api/event)
+[32mINFO    [0m root:test_Credkart_User.py:19 This is info log
+[33mWARNING [0m root:test_Credkart_User.py:20 This is warning log
+[1m[31mERROR   [0m root:test_Credkart_User.py:21 This is error log
+[31mCRITICAL[0m root:test_Credkart_User.py:22 This is critical log
